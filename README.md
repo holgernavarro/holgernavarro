@@ -17,12 +17,6 @@ I design PCBs in KiCad and Altium and write C/C++ firmware for ESP32 and Arm Cor
 
 ## Edge AI for accessibility
 
-<p>
-  <a href="https://www.hackster.io/contests/buildtogether2"><img alt="Build2gether 2.0: awarded twice" src="https://img.shields.io/badge/Build2gether_2.0-awarded_twice-d4a017?style=flat-square"></a>
-  <img alt="Hackster.io: host" src="https://img.shields.io/badge/Hackster.io-host-2e9fe6?style=flat-square&logo=hackster&logoColor=white">
-  <img alt="ETH Zürich: academic partner" src="https://img.shields.io/badge/ETH_Z%C3%BCrich-academic_partner-1f407a?style=flat-square">
-</p>
-
 Both projects run machine learning models directly on a microcontroller.
 
 <table>
