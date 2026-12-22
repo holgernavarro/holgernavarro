@@ -11,11 +11,17 @@
 
 I design PCBs in KiCad and Altium and write C/C++ firmware for ESP32 and Arm Cortex-M devices. I took an IoT measurement device from concept to production, with **100+ units now in operation**.
 
-- 🏆 Two projects recognized in the **Build2gether 2.0 Inclusive Innovation Challenge**
+- 🏆 Two projects awarded in [**Build2gether 2.0**](https://www.hackster.io/contests/buildtogether2), an international accessibility challenge on **Hackster.io** with **ETH Zürich** as an academic partner
 - 🎓 Electronic Engineering degree, with an honors thesis on muscle-signal computer control, graded 5.0/5.0
 - 🌎 Spanish (native) and English (professional)
 
 ## Edge AI for accessibility
+
+<p>
+  <a href="https://www.hackster.io/contests/buildtogether2"><img alt="Build2gether 2.0: awarded twice" src="https://img.shields.io/badge/Build2gether_2.0-awarded_twice-d4a017?style=flat-square"></a>
+  <img alt="Hackster.io: host" src="https://img.shields.io/badge/Hackster.io-host-2e9fe6?style=flat-square&logo=hackster&logoColor=white">
+  <img alt="ETH Zürich: academic partner" src="https://img.shields.io/badge/ETH_Z%C3%BCrich-academic_partner-1f407a?style=flat-square">
+</p>
 
 Both projects run machine learning models directly on a microcontroller.
 
@@ -27,7 +33,7 @@ Both projects run machine learning models directly on a microcontroller.
 
 Turns forearm muscle signals into keyboard and mouse input over Bluetooth.
 
-🏅 *Honorable Mention*
+🏅 *Honorable Mention, Build2gether 2.0*
 
 <img alt="RP2040" src="https://img.shields.io/badge/RP2040-30363d?style=flat-square"> <img alt="EMG" src="https://img.shields.io/badge/EMG-30363d?style=flat-square"> <img alt="Edge Impulse" src="https://img.shields.io/badge/Edge_Impulse-30363d?style=flat-square"> <img alt="BLE" src="https://img.shields.io/badge/BLE-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square">
 
@@ -40,7 +46,7 @@ Turns forearm muscle signals into keyboard and mouse input over Bluetooth.
 
 Recognizes voice commands offline to dispense measured portions of grain for people with visual impairments.
 
-🥈 *Runner-up*
+🥈 *Runner-up, Build2gether 2.0*
 
 <img alt="RP2040" src="https://img.shields.io/badge/RP2040-30363d?style=flat-square"> <img alt="Keyword spotting" src="https://img.shields.io/badge/Keyword_spotting-30363d?style=flat-square"> <img alt="Edge Impulse" src="https://img.shields.io/badge/Edge_Impulse-30363d?style=flat-square"> <img alt="Motor control" src="https://img.shields.io/badge/Motor_control-30363d?style=flat-square">
 
