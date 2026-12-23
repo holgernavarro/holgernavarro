@@ -15,6 +15,25 @@ I design PCBs in KiCad and Altium and write C/C++ firmware for ESP32 and Arm Cor
 - 🎓 Electronic Engineering degree, with an honors thesis on muscle-signal computer control, graded 5.0/5.0
 - 🌎 Spanish (native) and English (professional)
 
+## Secure embedded systems
+
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/holgernavarro/sel4-rpi-zero2w"><img alt="seL4 on the Raspberry Pi Zero 2 W" src="https://raw.githubusercontent.com/holgernavarro/sel4-rpi-zero2w/main/docs/img/banner.jpg"></a>
+</td>
+<td width="50%" valign="top">
+
+### [seL4 on the Raspberry Pi Zero 2 W](https://github.com/holgernavarro/sel4-rpi-zero2w)
+
+An experimental port of the seL4 microkernel to a board it does not officially support.
+
+✅ *Passes sel4test on real hardware, single-core and multicore*
+
+</td>
+</tr>
+</table>
+
 ## Edge AI for accessibility
 
 Both projects run machine learning models directly on a microcontroller.
