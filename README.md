@@ -9,11 +9,12 @@
   <img alt="Open to work" src="https://img.shields.io/badge/Open_to_work-2ea44f?style=flat-square">
 </p>
 
-I design PCBs in KiCad and Altium and write C/C++ firmware for ESP32 and Arm Cortex-M devices. I took an IoT measurement device from concept to production, with **100+ units now in operation**.
+Hi, I'm Holger, an electronics engineer from Colombia. I really enjoy building technology, and my projects usually end up with a bit of everything: electronics, code, some AI and, lately, a lot of security. Here's what I've been working on.
 
-- 🏆 Two projects awarded in [**Build2gether 2.0**](https://www.hackster.io/contests/buildtogether2), an international accessibility challenge on **Hackster.io** with **ETH Zürich** as an academic partner
-- 🎓 Electronic Engineering degree, with an honors thesis on muscle-signal computer control, graded 5.0/5.0
-- 🌎 Spanish (native) and English (professional)
+- 🔭 Working on **seL4** on a Raspberry Pi Zero 2 W
+- 🦀 Learning **Rust** for embedded
+- 📟 Shipped an ESP32 IoT device, **100+ units running**
+- 🏆 Two awards in [**Build2gether 2.0**](https://www.hackster.io/contests/buildtogether2), by **Hackster.io** with **ETH Zürich** as an academic partner
 
 ## Secure embedded systems
 
